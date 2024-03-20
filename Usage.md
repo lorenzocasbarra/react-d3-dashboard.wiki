@@ -5,3 +5,5 @@
   * Multi Line Chart
 * Help
   * Report Issue
+
+## Home Section
