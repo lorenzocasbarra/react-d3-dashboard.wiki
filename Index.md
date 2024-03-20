@@ -1,7 +1,7 @@
 Welcome to the react-d3-dashboard wiki!
 
-* [Installation](https://github.com/lorenzocasbarra/react-d3-dashboard/wiki/Installation).
-* [Usage](https://github.com/lorenzocasbarra/react-d3-dashboard/wiki/Usage).
+* [Installation](https://github.com/lorenzocasbarra/react-d3-dashboard/wiki/Installation)
+* [Usage](https://github.com/lorenzocasbarra/react-d3-dashboard/wiki/Usage)
   * Home
     * Data Manager
     * Data
