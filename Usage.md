@@ -1,7 +1,7 @@
 * Home
-* *  Data Manager
-* * Data
+  * Data Manager
+  * Data
 * Charts
-* * Multi Line Chart
+  * Multi Line Chart
 * Help
-* * Report Issue
+  * Report Issue
