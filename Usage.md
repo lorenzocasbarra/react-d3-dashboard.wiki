@@ -1,6 +1,7 @@
 # Home
 ## Data Manager
-### Upload your data
+From here you can upload and configure your data
+### Data Uploading
 ### Data Configuration
 ## Data
 # Charts
