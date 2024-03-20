@@ -3,8 +3,10 @@
 Here you can upload and configure your data
 ### Data Uploading
 You can submit data with the following fashions:
-* CSV File Upload: blah
-* Github Gist: blah blah
+* **CSV File Upload**: Select "Upload File", then click on the button and upload your data.csv file, a progress bar will display the upload status. 
+* **Github Gist**: Select "Get GitHub Gist", then paste your github gist link pointing to the csv raw data, which should look like the following:
+ <br>"https://gist.githubusercontent.com/your-user-id/your-gist-repo-id-number/raw/your-gist-repo-version-number/data.csv" <br>
+ and press "GET"
 
 In both cases your data should be a text file in comma-separated (csv) format.
 Depending on the "Data Type" (see [Data Configuration](https://github.com/lorenzocasbarra/react-d3-dashboard/wiki/Usage/_edit#data-configuration) selected the table format may vary. Currently this application supports only time series data hence the following format should be the only reference:
@@ -20,6 +22,8 @@ Depending on the "Data Type" (see [Data Configuration](https://github.com/lorenz
 Column headers have to be always included but there aren't any naming conventions since after the upload step, columns content is recognized and you will be prompted to select which ones are useful and should be kept for the visualization (see [Data Configuration](https://github.com/lorenzocasbarra/react-d3-dashboard/wiki/Usage/_edit#data-configuration)). Columns marked with (*) are mandatory and should always be present in your time series data sheet formatted as the example.
 
 ### Data Configuration
+* **Select Time**: From this selector you can select which one between the options loaded represents the header for your time stamps column
+* **Select Markers**: From this selector you can select which one between the options loaded represents the header for your time markers column
 ## Data
 Here you can visualize your uploaded data in a table format
 # Charts
