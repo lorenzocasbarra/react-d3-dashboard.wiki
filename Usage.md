@@ -1,1 +1,1 @@
-## Home Section
+## Home
