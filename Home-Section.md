@@ -1,1 +1,0 @@
-Home section description here
