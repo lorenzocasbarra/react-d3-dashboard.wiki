@@ -8,8 +8,8 @@ You can submit data with the following fashions:
 In both cases your data should be a text file in comma-separated (csv) format.
 Depending on the "Data Type" (see later section) selected the table format may vary. Currently this application supports only time series data hence the following format should be the only reference:
 
-| Left-aligned | Center-aligned | Right-aligned |
-|:-------------|:--------------:|--------------:|
+| Time points   | Entry Column   | Boolean Column |
+|:------------:|:--------------:|:-------------:|
 | Cell 1       |    Cell 2      |       Cell 3  |
 | Cell 4       |    Cell 5      |       Cell 6  |
 
