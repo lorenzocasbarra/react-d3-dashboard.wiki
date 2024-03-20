@@ -1,3 +1,3 @@
-## Home
-  ## Data Manager
-  ## Data
+# Home
+## Data Manager
+## Data
