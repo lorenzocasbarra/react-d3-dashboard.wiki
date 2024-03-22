@@ -25,6 +25,17 @@ Column headers have to be always included but there aren't any naming convention
 * **Input Data Name**: Write down a title for this dataset
 * **Select Time**: From this selector you can select which one between the options loaded represents the header for your time stamps column
 * **Select Markers**: From this selector you can select which one between the options loaded represents the header for your time markers column
+
+### Data Tags Uploading
+
+| Time Points<br>(mm/dd/YYYY) *   | Entry Column #1<br>(integers/float64)  |
+|:------------:|:--------------:|
+| 12/28/2011       |    0.000639      |
+| 01/30/2012       |    0.2502      |
+| 02/29/2012       |          |
+| 04/03/2012       |          |
+| 04/11/2012       |    0.1445      |
+
 ## Data
 Here you can visualize your uploaded data in a table format
 # Charts
