@@ -28,13 +28,13 @@ Column headers have to be always included but there aren't any naming convention
 
 ### Data Tags Uploading
 
-| Time Points<br>(mm/dd/YYYY) *   | Entry Column #1<br>(integers/float64)  |
+| ID<br>(strings) *   | Tag<br>(strings)  |
 |:------------:|:--------------:|
-| 12/28/2011       |    0.000639      |
-| 01/30/2012       |    0.2502      |
-| 02/29/2012       |          |
-| 04/03/2012       |          |
-| 04/11/2012       |    0.1445      |
+| Betaproteobacteria |    ra      |
+| Stool Lactoferrin |    stool      |
+| Pseudomonas citronellolis       |    bacteria      |
+| Stool SIgA       |    stool      |
+| panClostridium_symbiosum       |    ra      |
 
 ## Data
 Here you can visualize your uploaded data in a table format
