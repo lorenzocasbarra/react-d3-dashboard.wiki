@@ -23,6 +23,7 @@ Column headers have to be always included but there aren't any naming convention
 
 ### Data Configuration
 * **Input Data Name**: Write down a title for this dataset
+* **Select Data Type**: Select what type of data you have uploaded (at the moment only Time Series are supported)
 * **Select Time**: From this selector you can select which one between the options loaded represents the header for your time stamps column
 * **Select Markers**: From this selector you can select which one between the options loaded represents the header for your time markers column
 
