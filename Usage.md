@@ -28,7 +28,9 @@ Column headers have to be always included but there aren't any naming convention
 
 ### Data Tags Uploading
 
-| ID<br>(strings) *   | Tag<br>(strings)  |
+You can submit data as you did with the main data file (see [Data Uploading](https://github.com/lorenzocasbarra/react-d3-dashboard/wiki/Usage/_edit#data-manager)). The format is again a csv file, but with two columns this time, named ID and Tag. This effectively links players to a category of your choice. An example of the file is provided below:
+
+| ID<br>(strings) *   | Tag<br>(strings) * |
 |:------------:|:--------------:|
 | Betaproteobacteria |    ra      |
 | Stool Lactoferrin |    stool      |
@@ -36,8 +38,10 @@ Column headers have to be always included but there aren't any naming convention
 | Stool SIgA       |    stool      |
 | panClostridium_symbiosum       |    ra      |
 
+Columns marked with (*) are mandatory.
+
 ## Data
-Here you can visualize your uploaded data in a table format
+Here you can visualize your uploaded data in a table format after loaded from the selector.
 # Charts
 ## Multi Line Chart
 # Help
