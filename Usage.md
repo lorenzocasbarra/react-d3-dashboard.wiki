@@ -22,6 +22,7 @@ Depending on the "Data Type" (see [Data Configuration](https://github.com/lorenz
 Column headers have to be always included but there aren't any naming conventions since after the upload step, columns content is recognized and you will be prompted to select which ones are useful and should be kept for the visualization (see [Data Configuration](https://github.com/lorenzocasbarra/react-d3-dashboard/wiki/Usage/_edit#data-configuration)). Columns marked with (*) are mandatory and should always be present in your time series data sheet formatted as the example.
 
 ### Data Configuration
+* **Input Title**: Write down a title for this dataset
 * **Select Time**: From this selector you can select which one between the options loaded represents the header for your time stamps column
 * **Select Markers**: From this selector you can select which one between the options loaded represents the header for your time markers column
 ## Data
